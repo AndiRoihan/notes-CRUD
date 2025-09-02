@@ -1,0 +1,18 @@
+# General
+.DS_Store
+*.log
+
+# Laravel Backend (di dalam folder backend)
+/backend/vendor/
+/backend/node_modules/
+/backend/.env
+/backend/public/storage
+/backend/storage/framework/
+/backend/storage/logs/
+
+# Next.js Frontend (di dalam folder frontend/fe-notes)
+/frontend/fe-notes/node_modules/
+/frontend/fe-notes/.next/
+/frontend/fe-notes/out/
+/frontend/fe-notes/.env.local
+/frontend/fe-notes/.env
